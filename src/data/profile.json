@@ -1,0 +1,258 @@
+{
+  "basics": {
+    "name": "Yuvraj Singh",
+    "designation": "AI Engineer",
+    "avatar": "/images/yuvraj.jpg",
+    "avatarAlt": "Portrait of Yuvraj Singh",
+    "contact": [
+      {
+        "type": "phone",
+        "label": "+91 89329 38268",
+        "href": "tel:+918932938268"
+      },
+      {
+        "type": "email",
+        "label": "yuvrajsingh.tech@protonmail.com",
+        "href": "mailto:yuvrajsingh.tech@protonmail.com"
+      },
+      {
+        "type": "location",
+        "label": "India"
+      }
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/Yuvraj-ai",
+        "icon": "github"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/imeyuvi/",
+        "icon": "linkedin"
+      },
+      {
+        "label": "LeetCode",
+        "href": "https://leetcode.com/u/ys9415648957/",
+        "icon": "leetcode"
+      }
+    ],
+    "resume": {
+      "label": "Download Resume",
+      "href": "https://drive.google.com/file/d/1xbjyTv5-QV2SGXBXL4mzsobc5xlIRxDf/view?usp=sharing"
+    }
+  },
+  "sections": {
+    "summary": "PROFESSIONAL SUMMARY",
+    "skills": "Core Skills & Tools",
+    "experience": "PROFESSIONAL EXPERIENCE",
+    "publications": "PUBLICATIONS",
+    "projects": "KEY PROJECTS",
+    "education": "EDUCATION",
+    "certifications": "CERTIFICATIONS",
+    "additional": "ADDITIONAL INFORMATION"
+  },
+  "summary": "AI Engineer building production GenAI systems across retrieval, multi-agent orchestration, and full-stack delivery. At Mariapps Marine Solutions I shipped an agentic procurement assistant, connected multimodal document understanding to a multi-agent platform, and optimised a document-intelligence system serving 700,000+ maritime records, cutting search latency by 70%. I care about systems that are measurable, well-reviewed, and genuinely useful, from RAG retrieval and evaluation to code-quality gates and CI/CD. I hold a B.Tech in Computer Science (AI & ML) from Vellore Institute of Technology, and my sarcasm-aware sentiment research was published at IEEE CSNT 2026.",
+  "skills": [
+    {
+      "label": "Backend",
+      "items": [
+        "Python",
+        "TypeScript",
+        "SQL",
+        "FastAPI",
+        "SQLAlchemy",
+        "WebSocket",
+        "Celery",
+        "React"
+      ]
+    },
+    {
+      "label": "AI & GenAI",
+      "items": [
+        "LangChain",
+        "LangGraph",
+        "Multi-Agent Systems",
+        "RAG",
+        "FAISS",
+        "Azure OpenAI",
+        "Pydantic"
+      ]
+    },
+    {
+      "label": "Data & DevOps",
+      "items": [
+        "PostgreSQL",
+        "MongoDB",
+        "CosmosDB",
+        "Redis",
+        "Docker",
+        "CI/CD"
+      ]
+    },
+    {
+      "label": "Frameworks & Libraries",
+      "items": [
+        "TensorFlow",
+        "PyTorch",
+        "Streamlit",
+        "Flask",
+        "REST APIs"
+      ]
+    },
+    {
+      "label": "Tools & Platforms",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "Jupyter",
+        "OpenCode",
+        "Claude Code",
+        "ChatGPT",
+        "Gemini"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Junior GenAI Intern",
+      "company": "Mariapps Marine Solutions (Schulte Group)",
+      "period": [
+        "Jan 2026",
+        "Jul 2026"
+      ],
+      "type": [
+        "Full-time",
+        "Onsite"
+      ],
+      "location": "Kochi, India",
+      "bullets": [
+        "Engineered QuoteBot, an agentic procurement and quotation system integrating Microsoft Graph and Zoho Inventory APIs, with configurable client-specific business rules, automated vendor replenishment, and human-approval gating before delivery.",
+        "Built a multimodal document-processing integration for Dolphin AI, connecting its core agent to a vision agent (GPT-4.1) and a quality-gated PyMuPDF to Mistral Document AI fallback so PDF, DOCX, image, and XLSX inputs work across varying document quality.",
+        "Optimised QDMS AI, a document-intelligence platform serving 700,000+ maritime documents, implementing MMR retrieval, redesigning Cosmos DB indexing, and rebuilding grounded prompts, cutting search latency by 70% (about 50s to 15s) across hybrid vector/SQL and SQL-agent architectures.",
+        "Reviewed and audited 30,000+ lines of code for bugs, inefficiencies, and suboptimal AI-generated implementations, gating changes before stable-branch merges to keep production code tested."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "kicker": "IEEE CSNT 2026 · Published research",
+      "title": "Cultural and Sarcastic Context Aware Sentimental Analysis with Large Language Model and Rule Based Heuristics: An Empirical Study",
+      "authors": [
+        "Bhaskar Chari",
+        "Hardik Rawat",
+        "Jay Vivek Yadav",
+        "Umair Ullah",
+        "Yuvraj Singh"
+      ],
+      "venue": "2026 IEEE 15th International Conference on Communication Systems and Network Technologies (CSNT) · Al-Khobar, Saudi Arabia · 7–9 April 2026 · DOI 10.1109/CSNT69054.2026.11502364",
+      "description": "Introduces SentimentR: a fast rule-based core paired with an LLM wrapper used only when text is ambiguous, sarcastic or culturally marked. My part: data gathering, preprocessing and prompt engineering. Evaluated on IMDb, SARC and Amazon Multilingual Reviews.",
+      "metrics": {
+        "label": "Accuracy on SARC (sarcasm-heavy)",
+        "items": [
+          { "name": "SentimentR", "value": 0.91 },
+          { "name": "BERT", "value": 0.78 },
+          { "name": "VADER", "value": 0.52 }
+        ]
+      },
+      "href": "https://ieeexplore.ieee.org/document/11502364",
+      "linkLabel": "Read on IEEE Xplore"
+    }
+  ],
+  "projects": [
+    {
+      "name": "MokinjAI",
+      "subtitle": "Platform for building custom AI assistants",
+      "href": "https://github.com/Yuvraj-ai/MokinjAI-RE",
+      "image": "/images/project-mokinjay.png",
+      "imageAlt": "MokinjAI visual agent-builder canvas",
+      "description": "A platform where teams compose LLM-backed autonomous agents from system prompts, tools, knowledge bases, subagents, and models, then run them through a playground or REST API. Agents work inside secure Docker pods, answer from uploaded and cloud documents, and generate PDF, Word, and Excel reports, with activity dashboards and run logs that make failures, latency, and cost traceable."
+    },
+    {
+      "name": "Advanced Deep Research",
+      "subtitle": "Evidence-first autonomous research agent",
+      "href": "https://github.com/Yuvraj-ai/Project-Goldfish-s-Dream",
+      "image": "/images/advanced-deep-research.png",
+      "imageAlt": "Advanced Deep Research report dashboard",
+      "description": "A production-grade research platform with structured EvidenceCards, nine adaptive research modes, and professional reports in PDF, DOCX, HTML, JSON, and BibTeX. Its 19-node LangGraph pipeline spans arXiv, Semantic Scholar, PubMed, Crossref, and Tavily, with STORM-style multi-perspective planning, a four-agent QA reviewer loop, prompt-injection defence, and a REST API."
+    },
+    {
+      "name": "ops-mcp",
+      "subtitle": "Commerce-ops MCP server",
+      "href": "https://github.com/Yuvraj-ai/ops-mcp",
+      "image": "/images/ops-mcp.png",
+      "imageAlt": "ops-mcp terminal and tool execution interface",
+      "description": "A remotely hosted MCP server that lets a non-technical operations user resolve a commerce ticket end to end: investigate with read-only tools, diagnose the mismatch, recommend a resolution, wait for explicit approval, then execute with idempotent, transaction-safe write tools."
+    },
+    {
+      "name": "SmartEmailz",
+      "subtitle": "AI email productivity agent",
+      "href": "https://github.com/Yuvraj-ai/SmartEmailz",
+      "image": "/images/emai-agent.png",
+      "imageAlt": "SmartEmailz AI inbox interface",
+      "description": "An AI inbox manager that categorises mail, extracts action items, answers questions with RAG over your inbox, and drafts context-aware replies with editable system prompts. Built with Streamlit, LangChain, LangGraph, and Gemini."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech Computer Science Engineering, specialisation in AI & ML",
+      "college": "Vellore Institute of Technology",
+      "period": [
+        "Oct 2022",
+        "Oct 2026"
+      ],
+      "location": "Vellore, India"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+      "issuer": "Oracle",
+      "href": "https://catalog-education.oracle.com/ords/certview/sharebadge?id=24E11C07C61A5F1237534F165CDB94DB9B813EFB93477AA14432C6B6CB7C7669"
+    },
+    {
+      "name": "GitHub Foundations",
+      "issuer": "GitHub",
+      "href": "https://www.credly.com/badges/7deb67cc-42a5-4922-882f-37b1bed98a74/linked_in_profile"
+    },
+    {
+      "name": "Docker Foundations Professional Certificate",
+      "issuer": "Docker",
+      "href": "https://www.linkedin.com/learning/certificates/223ab61f88a0f015a6b5adb2549ea24fe4d210e68948c7fc7403c467e5e3f1e1"
+    },
+    {
+      "name": "Prompt Design in Vertex AI Skill Badge",
+      "issuer": "Google",
+      "href": "https://www.credly.com/badges/5df1f0e0-732f-456a-89d2-dc1d997f1511/public_url"
+    },
+    {
+      "name": "Build Real World AI Applications with Gemini and Imagen",
+      "issuer": "Google",
+      "href": "https://www.credly.com/badges/ede9b503-47c9-4d1d-9407-81b61e0b050d/public_url"
+    },
+    {
+      "name": "Project: Deep Agents",
+      "issuer": "LangChain",
+      "href": "https://academy.langchain.com/certificates/6qehppodr1"
+    }
+  ],
+  "additional": [
+    {
+      "label": "Languages",
+      "value": "English (Fluent) | Hindi (Fluent)"
+    },
+    {
+      "label": "Nationality",
+      "value": "Indian"
+    },
+    {
+      "label": "Availability",
+      "value": "Open to full-time roles"
+    },
+    {
+      "label": "Work Mode",
+      "value": "Onsite | Remote | Hybrid"
+    }
+  ]
+}
