@@ -166,6 +166,7 @@
       "subtitle": "Platform for building custom AI assistants",
       "href": "https://mokinjay-web.onrender.com/demo",
       "images": [
+        "/images/mokinjay/00-login.webp",
         "/images/mokinjay/01-live-activity.png",
         "/images/mokinjay/02-live-activity-logs.png",
         "/images/mokinjay/03-completed-run-details.png",
