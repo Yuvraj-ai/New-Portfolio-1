@@ -114,6 +114,15 @@ for (const [index, item] of (data.projects ?? []).entries()) {
   if (item.href !== undefined && !/^https?:\/\//.test(item.href)) {
     fail(`projects[${index}].href must start with http:// or https://`)
   }
+  if (
+    item.images !== undefined &&
+    (!Array.isArray(item.images) || item.images.length === 0 || item.images.some((src) => !isText(src)))
+  ) {
+    fail(`projects[${index}].images must be a non-empty array of paths`)
+  }
+  if (item.portrait !== undefined && typeof item.portrait !== 'boolean') {
+    fail(`projects[${index}].portrait must be a boolean`)
+  }
 }
 
 for (const [index, item] of (data.education ?? []).entries()) {
@@ -133,7 +142,7 @@ for (const [index, item] of (data.additional ?? []).entries()) {
 
 const assetPaths = new Set([
   data.basics?.avatar,
-  ...(data.projects ?? []).map((project) => project.image).filter(Boolean),
+  ...(data.projects ?? []).flatMap((project) => project.images ?? []),
 ])
 for (const asset of assetPaths) {
   try {

@@ -43,7 +43,7 @@ No environment variables or backend are required.
 
 - Reference-derived type scale, spacing, colors, and mobile reflow.
 - Inertial wheel scrolling matching the reference site.
-- Cursor-following project previews on desktop.
+- Cursor-following project previews on desktop, with a slow cross-fade slideshow for multi-image projects.
 - Hover/press states on buttons, social circles, and project links.
 - Keyboard focus rings, a skip link, `prefers-reduced-motion` support, and a
   print stylesheet.

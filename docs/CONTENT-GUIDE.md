@@ -97,8 +97,9 @@ site updates.
       "name": "Project name",
       "subtitle": "Used in the hover preview",
       "href": "https://github.com/...",
-      "image": "/images/project.png",
-      "imageAlt": "What the screenshot shows",
+      "images": ["/images/project-1.png", "/images/project-2.png"],
+      "imageAlt": "What the screenshots show",
+      "portrait": false,
       "description": "One or two sentences."
     }
   ],
@@ -129,7 +130,8 @@ site updates.
 | `experience[].type` | Joined with `", "` onto the meta line. Omit for no meta. |
 | `experience[].location` | Joined with `" | "` after company and type. |
 | `projects[].href` | Makes the project name a link. Omit for a plain title. |
-| `projects[].image` | Optional. Powers the cursor-following preview on desktop. |
+| `projects[].images` | Optional. Powers the cursor-following preview on desktop; two or more images cross-fade as a slow slideshow. |
+| `projects[].portrait` | Optional. Set `true` for phone screenshots so the preview uses a tall frame. |
 | `publications[].kicker` | Optional. Small label above the title. |
 | `publications[].authors` | Optional. Array of names shown under an "Authors" label. |
 | `publications[].metrics` | Optional. `label` plus `items` of `{ name, value }`; value is 0–1 and renders as a bar and a two-decimal number. |

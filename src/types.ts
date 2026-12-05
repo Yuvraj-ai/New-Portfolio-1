@@ -75,8 +75,9 @@ export interface Project {
   name: string
   subtitle?: string
   href?: string
-  image?: string
+  images?: string[]
   imageAlt?: string
+  portrait?: boolean
   description: string
 }
 

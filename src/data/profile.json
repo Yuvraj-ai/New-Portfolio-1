@@ -164,16 +164,40 @@
     {
       "name": "MokinjAI",
       "subtitle": "Platform for building custom AI assistants",
-      "href": "https://github.com/Yuvraj-ai/MokinjAI-RE",
-      "image": "/images/project-mokinjay.png",
-      "imageAlt": "MokinjAI visual agent-builder canvas",
+      "href": "https://mokinjay-web.onrender.com/demo",
+      "images": [
+        "/images/mokinjay/01-live-activity.png",
+        "/images/mokinjay/02-live-activity-logs.png",
+        "/images/mokinjay/03-completed-run-details.png",
+        "/images/mokinjay/04-live-playground-openui.png",
+        "/images/mokinjay/05-live-openui-research.png",
+        "/images/mokinjay/06-live-web-research-run.png"
+      ],
+      "imageAlt": "MokinjAI live activity, run logs, and playground screens",
       "description": "A platform where teams compose LLM-backed autonomous agents from system prompts, tools, knowledge bases, subagents, and models, then run them through a playground or REST API. Agents work inside secure Docker pods, answer from uploaded and cloud documents, and generate PDF, Word, and Excel reports, with activity dashboards and run logs that make failures, latency, and cost traceable."
+    },
+    {
+      "name": "Looky MCP",
+      "subtitle": "Vision tools for text-only coding agents",
+      "href": "https://looky-mcp.onrender.com/login",
+      "images": ["/images/looky.png"],
+      "imageAlt": "Looky MCP sign-in screen",
+      "description": "A self-hosted MCP server that gives text-only coding agents eyes: describe_image and ocr_image tools route screenshots, UI bugs, and diagrams to a vision model (GPT-4o, Claude via OpenRouter, or a local vLLM/Ollama endpoint), then return the result to the agent. Includes a web console for accounts, API keys, and usage."
+    },
+    {
+      "name": "oneMind",
+      "subtitle": "Local-first memory assistant for Android",
+      "href": "https://github.com/Yuvraj-ai/oneMind/releases/tag/v0.4.0",
+      "images": ["/images/onemind/01.jpeg", "/images/onemind/02.jpeg"],
+      "imageAlt": "oneMind memory detail and feed screens",
+      "portrait": true,
+      "description": "A local-first memory assistant for Android. Save links, text, screenshots, and photos from any app, then find them by describing them the way you remember them. On-device OCR, AI summaries, entity extraction, and a vector index keep everything searchable, with memories stored in local SQLite and no account or telemetry."
     },
     {
       "name": "Advanced Deep Research",
       "subtitle": "Evidence-first autonomous research agent",
       "href": "https://github.com/Yuvraj-ai/Project-Goldfish-s-Dream",
-      "image": "/images/advanced-deep-research.png",
+      "images": ["/images/advanced-deep-research.png"],
       "imageAlt": "Advanced Deep Research report dashboard",
       "description": "A production-grade research platform with structured EvidenceCards, nine adaptive research modes, and professional reports in PDF, DOCX, HTML, JSON, and BibTeX. Its 19-node LangGraph pipeline spans arXiv, Semantic Scholar, PubMed, Crossref, and Tavily, with STORM-style multi-perspective planning, a four-agent QA reviewer loop, prompt-injection defence, and a REST API."
     },
@@ -181,7 +205,7 @@
       "name": "ops-mcp",
       "subtitle": "Commerce-ops MCP server",
       "href": "https://github.com/Yuvraj-ai/ops-mcp",
-      "image": "/images/ops-mcp.png",
+      "images": ["/images/ops-mcp.png"],
       "imageAlt": "ops-mcp terminal and tool execution interface",
       "description": "A remotely hosted MCP server that lets a non-technical operations user resolve a commerce ticket end to end: investigate with read-only tools, diagnose the mismatch, recommend a resolution, wait for explicit approval, then execute with idempotent, transaction-safe write tools."
     },
@@ -189,7 +213,7 @@
       "name": "SmartEmailz",
       "subtitle": "AI email productivity agent",
       "href": "https://github.com/Yuvraj-ai/SmartEmailz",
-      "image": "/images/emai-agent.png",
+      "images": ["/images/emai-agent.png"],
       "imageAlt": "SmartEmailz AI inbox interface",
       "description": "An AI inbox manager that categorises mail, extracts action items, answers questions with RAG over your inbox, and drafts context-aware replies with editable system prompts. Built with Streamlit, LangChain, LangGraph, and Gemini."
     }
