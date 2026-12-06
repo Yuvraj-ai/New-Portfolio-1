@@ -189,7 +189,7 @@
       "name": "oneMind",
       "subtitle": "Local-first memory assistant for Android",
       "href": "https://github.com/Yuvraj-ai/oneMind/releases/tag/v0.4.0",
-      "images": ["/images/onemind/01.jpeg", "/images/onemind/02.jpeg"],
+      "images": ["/images/onemind/02.jpeg", "/images/onemind/01.jpeg"],
       "imageAlt": "oneMind memory detail and feed screens",
       "portrait": true,
       "description": "A local-first memory assistant for Android. Save links, text, screenshots, and photos from any app, then find them by describing them the way you remember them. On-device OCR, AI summaries, entity extraction, and a vector index keep everything searchable, with memories stored in local SQLite and no account or telemetry."
